@@ -20,9 +20,10 @@ const Heart = ({ delay, duration, size, left }: { delay: number; duration: numbe
       position: "fixed",
       left: `${left}%`,
       fontSize: `${size}px`,
-      color: "rgba(255, 182, 193, 0.4)", // Light pink
+      color: "rgba(220, 20, 60, 0.6)", // Deeper, more vibrant crimson red
       zIndex: 0,
-      pointerEvents: "none"
+      pointerEvents: "none",
+      filter: "drop-shadow(0 0 5px rgba(220, 20, 60, 0.3))"
     }}
   >
     ♥

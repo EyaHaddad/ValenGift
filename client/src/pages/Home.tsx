@@ -63,19 +63,19 @@ export default function Home() {
 
             <motion.h1
               animate={{ 
-                scale: [1, 1.02, 1],
+                scale: [1, 1.05, 1],
                 textShadow: [
-                  "0 0 20px rgba(255, 105, 180, 0.3)",
-                  "0 0 35px rgba(255, 105, 180, 0.6)",
-                  "0 0 20px rgba(255, 105, 180, 0.3)"
+                  "0 0 25px rgba(255, 20, 147, 0.4)",
+                  "0 0 50px rgba(255, 20, 147, 0.8)",
+                  "0 0 25px rgba(255, 20, 147, 0.4)"
                 ]
               }}
               transition={{ 
-                duration: 3, 
+                duration: 4, 
                 repeat: Infinity, 
                 ease: "easeInOut" 
               }}
-              className="font-serif text-6xl md:text-8xl lg:text-9xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-rose-500 via-pink-600 to-rose-400 pb-2"
+              className="font-serif text-6xl md:text-8xl lg:text-9xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-br from-rose-600 via-pink-700 to-rose-500 pb-4 uppercase"
             >
               EYA HADDAD
             </motion.h1>
