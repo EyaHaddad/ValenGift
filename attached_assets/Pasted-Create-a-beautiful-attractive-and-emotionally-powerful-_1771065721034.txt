@@ -1,0 +1,105 @@
+Create a beautiful, attractive, and emotionally powerful Valentine’s Day web interface dedicated to lovely people.
+
+The design must feel:
+
+Romantic
+
+Elegant
+
+Soft but energetic
+
+Full of joy, warmth, and love
+
+🎨 Visual Style
+
+Soft pink, red, rose-gold, and white gradient color palette
+
+Floating animated hearts in the background (different sizes, slow smooth movement)
+
+Light sparkles or glowing particles moving gently
+
+Smooth background motion (subtle animated gradient or dreamy moving light waves)
+
+Slight parallax effect for depth
+
+Soft shadows and glowing effects
+
+✨ Main Focus
+
+Display the name EYA HADDAD in BIG, elegant, stylish typography in the center
+
+The name must glow softly and feel luxurious and unique
+
+Add a subtitle like:
+
+“With love, from my heart to yours 💕”
+or
+“Spreading love, joy, and light this Valentine’s Day”
+
+💌 Personal Identity Element (Important)
+
+Add a unique signature mark that makes it clearly mine and not generic:
+
+Create a custom signature text like:
+
+✨ Designed & Loved by Eya Haddad – 2026 Edition ✨
+
+Include a small elegant handwritten-style signature in the bottom corner:
+
+Eya ♡ 14.02.2026
+
+Add a subtle watermark pattern in the background with a repeated faint text:
+
+EH Signature Love
+
+Make the signature visually integrated and artistic so it cannot be mistaken for anyone else.
+
+🌹 Extra Emotional Elements
+
+Floating romantic quotes fading in and out softly
+
+Soft heartbeat animation effect (very subtle pulse on the name)
+
+Gentle fade-in entrance animation on page load
+
+Smooth scrolling effect even if it’s a single page
+
+Elegant serif + handwritten font combination
+
+🚫 Restrictions
+
+No buttons
+
+No forms
+
+No navigation bar
+
+No interactive elements required
+
+Focus entirely on emotion, beauty, and identity
+
+💫 Final Feeling
+
+The page should feel:
+
+Personal
+
+Unique
+
+Luxurious
+
+Romantic
+
+Warm
+
+Memorable
+
+It should immediately make people:
+
+Recognize that it’s from Eya Haddad
+
+Feel the love and energy
+
+Smile when they see it
+
+Make it modern, smooth, responsive, and visually stunning.
