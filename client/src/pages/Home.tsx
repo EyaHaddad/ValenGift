@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { FloatingHearts } from "@/components/FloatingHearts";
 import { Sparkles } from "@/components/Sparkles";
 import { useEffect, useState } from "react";
-import { useMessages } from "@/hooks/use-messages";
 
 // Romantic quotes to cycle through
 const quotes = [
@@ -15,7 +14,6 @@ const quotes = [
 
 export default function Home() {
   const [currentQuoteIndex, setCurrentQuoteIndex] = useState(0);
-  const { data: messages } = useMessages(); // Although pure visual, we fetch if any dynamic messages exist
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -62,22 +60,27 @@ export default function Home() {
             </motion.h2>
 
             <motion.h1
+              initial={{ opacity: 0, y: 20 }}
               animate={{ 
-                scale: [1, 1.05, 1],
+                opacity: 1,
+                y: 0,
                 textShadow: [
-                  "0 0 25px rgba(255, 20, 147, 0.4)",
-                  "0 0 50px rgba(255, 20, 147, 0.8)",
-                  "0 0 25px rgba(255, 20, 147, 0.4)"
+                  "0 4px 30px rgba(244, 63, 94, 0.3)",
+                  "0 4px 60px rgba(244, 63, 94, 0.5)",
+                  "0 4px 30px rgba(244, 63, 94, 0.3)"
                 ]
               }}
               transition={{ 
-                duration: 4, 
-                repeat: Infinity, 
-                ease: "easeInOut" 
+                opacity: { duration: 1.2, delay: 0.3 },
+                y: { duration: 1.2, delay: 0.3 },
+                textShadow: { duration: 3, repeat: Infinity, ease: "easeInOut" }
               }}
-              className="font-serif text-6xl md:text-8xl lg:text-9xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-br from-rose-600 via-pink-700 to-rose-500 pb-4 uppercase"
+              className="font-script text-7xl md:text-9xl lg:text-[7rem] font-normal tracking-wide text-rose-500 pb-4 drop-shadow-sm"
+              style={{
+                textShadow: "0 4px 30px rgba(244, 63, 94, 0.3), 0 2px 4px rgba(0,0,0,0.1)"
+              }}
             >
-              EYA HADDAD
+              Eya Haddad
             </motion.h1>
 
             <motion.div
@@ -114,30 +117,17 @@ export default function Home() {
           </div>
         </motion.div>
 
-        {/* Floating Message from DB (if visible) */}
-        {messages && messages.filter(m => m.isVisible).map((msg) => (
-           <motion.div
-             key={msg.id}
-             initial={{ opacity: 0 }}
-             animate={{ opacity: 1 }}
-             transition={{ delay: 2 }}
-             className="mt-8 p-6 bg-white/30 backdrop-blur-sm rounded-xl border border-white/50 shadow-sm"
-           >
-             <p className="font-serif text-rose-800 text-lg">{msg.content}</p>
-           </motion.div>
-        ))}
-
       </main>
 
-      {/* Footer Signatures - Bottom Corners */}
-      <footer className="fixed bottom-0 left-0 w-full p-6 md:p-10 z-30 flex flex-col md:flex-row justify-between items-end pointer-events-none">
+      {/* Footer Signatures */}
+      <footer className="fixed bottom-0 left-0 w-full p-6 md:p-10 z-50 flex flex-row justify-between items-end pointer-events-none">
         
         {/* Left Signature */}
         <motion.div 
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 2, duration: 1 }}
-          className="text-left mb-4 md:mb-0"
+          className="text-left"
         >
           <p className="text-xs md:text-sm text-slate-400 font-sans tracking-widest uppercase mb-1">
             Created with love
@@ -148,7 +138,7 @@ export default function Home() {
           </p>
         </motion.div>
 
-        {/* Right Handwritten Signature */}
+        {/* Handwritten Signature */}
         <motion.div 
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
